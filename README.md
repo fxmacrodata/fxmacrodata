@@ -4,6 +4,8 @@
 ![Python Versions](https://img.shields.io/pypi/pyversions/fxmacrodata?style=flat-square)
 ![License](https://img.shields.io/github/license/fxmacrodata/fxmacrodata?style=flat-square)
 ![Build](https://img.shields.io/github/actions/workflow/status/fxmacrodata/fxmacrodata/ci-cd.yml?style=flat-square&logo=github)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fxmacrodata-fxmacrodata-125ade86/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fxmacrodata-fxmacrodata-125ade86)
+
 
 The **FXMacroData Python SDK** provides a simple and efficient interface for fetching **macroeconomic indicators**, **forex prices**, **release calendars**, **COT positioning**, and **commodity prices** from [FXMacroData](https://fxmacrodata.com/?utm_source=github&utm_medium=referral&utm_campaign=fxmacrodata&utm_content=readme).  
 
